@@ -17,6 +17,7 @@ public class Logical {
 
         System.out.println("Logicaland : " + result);
         System.out.println( (3>2) && (5>0));
+        System.out.println(" This is Logical or: " + ((3>12) || (50<0)));
 
         System.out.println("Logical AND (x && y): " + andResult);
         System.out.println("Logical AND (x && z): " + andResult2);
